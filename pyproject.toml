@@ -20,13 +20,13 @@ email = "william@subtlecoolness.com"
 
 [build-system]
 build-backend = "uv_build"
-requires = ["uv-build>=0.9.22,<0.13.0"]
+requires = ["uv-build>=0.13.10,<0.14.0"]
 
 [dependency-groups]
 dev = [
     "ruff>=0.17.6",
-    "ty>=0.0.10",
-    "uv-build>=0.9.22",
+    "ty>=0.0.114",
+    "uv-build>=0.13.10",
 ]
 
 [tool.ruff.lint]
