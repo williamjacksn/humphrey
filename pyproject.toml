@@ -24,7 +24,7 @@ requires = ["uv-build>=0.9.22,<0.13.0"]
 
 [dependency-groups]
 dev = [
-    "ruff>=0.16.5",
+    "ruff>=0.17.6",
     "ty>=0.0.10",
     "uv-build>=0.9.22",
 ]
